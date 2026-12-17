@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>team_04</name>
+  <version>1.0.0</version>
+  <description>ROS 2 Python autonomous navigation and multi-robot combat agents (Crono Bot &amp; Bot Royale) for CoppeliaSim</description>
+  <maintainer email="josemarialopezsanchez23@gmail.com">José María López Sánchez</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rosgame_bridge</exec_depend>
+  <exec_depend>rosgame_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
